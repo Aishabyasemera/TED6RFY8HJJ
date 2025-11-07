@@ -1,0 +1,31 @@
+.container{
+    background: black;
+    height: 100px;  /* hauteur */
+    width: 100px; /* largeur */
+    border-radius: 50%;
+}
+
+p{
+    color: red;  /* couleur */
+}
+
+.rouge{
+    height: 200px;
+    width: 200px;
+    animation: aisha 1s infinite ease ;
+}
+
+@keyframes aisha {
+    0%{
+        width: 200px;
+        background: white;
+    }
+    50%{
+        width: 1000px;
+        background: chartreuse;
+    }
+    100%{
+        width: 200px;
+        background: yellow;
+    }
+}
